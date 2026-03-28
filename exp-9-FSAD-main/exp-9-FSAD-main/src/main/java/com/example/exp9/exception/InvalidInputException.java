@@ -1,0 +1,7 @@
+package com.example.exp9.exception;
+
+public class InvalidInputException extends RuntimeException {
+    public InvalidInputException(String message) {
+        super(message);
+    }
+}
